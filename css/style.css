@@ -1,0 +1,550 @@
+/*
+Theme Name: UI & UX Portfolio
+Theme URI: https://github.com/imammulhaqrosyadi/maya-portfolio-theme
+Author: Custom Developer
+Author URI: https://github.com/imammulhaqrosyadi
+Description: A premium dark mode minimalist portfolio theme converted from Claude Design. Features Hanken Grotesk and JetBrains Mono typography, custom keyframe animations, and custom page templates.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+Text Domain: maya-portfolio
+*/
+
+/* Reset & Global */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a0a0b;
+  color: #ECECEC;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(255, 122, 69, 0.28);
+  color: #fff;
+}
+
+/* Animations from Design */
+@keyframes pf-float-a {
+  0%, 100% { transform: rotate(-7deg) translateY(0); }
+  50% { transform: rotate(-7deg) translateY(-10px); }
+}
+
+@keyframes pf-float-b {
+  0%, 100% { transform: rotate(4deg) translateY(0); }
+  50% { transform: rotate(4deg) translateY(-15px); }
+}
+
+@keyframes pf-float-c {
+  0%, 100% { transform: rotate(-2.5deg) translateY(0); }
+  50% { transform: rotate(-2.5deg) translateY(-7px); }
+}
+
+@keyframes pf-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 122, 69, 0.55); }
+  70% { box-shadow: 0 0 0 7px rgba(255, 122, 69, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 122, 69, 0); }
+}
+
+@keyframes pf-pulse-green {
+  0% { box-shadow: 0 0 0 0 rgba(91, 200, 138, 0.55); }
+  70% { box-shadow: 0 0 0 7px rgba(91, 200, 138, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(91, 200, 138, 0); }
+}
+
+/* Responsive Hide Helper */
+@media (max-width: 400px) {
+  [data-hide-sm] {
+    display: none !important;
+  }
+}
+
+/* Gutenberg Editor Compatibility Styles */
+.wp-block-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+blockquote {
+  margin: 34px 0 0;
+  padding: 4px 0 4px 20px;
+  border-left: 2px solid var(--accent, #FF7A45);
+  font-size: clamp(18px, 3vw, 21px);
+  line-height: 1.5;
+  color: #e6e6e8;
+  letter-spacing: -0.01em;
+  font-style: italic;
+}
+
+/* Primary Navigation Menu Styling */
+.primary-menu-nav {
+  display: flex;
+}
+
+.primary-menu-list {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.primary-menu-list li {
+  margin: 0;
+  padding: 0;
+}
+
+.primary-menu-list li a {
+  color: #6a6a72;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.primary-menu-list li a:hover {
+  color: #ECECEC;
+}
+
+/* Testimonial Content Overrides (No italics, no left borders) */
+.testimonial-content,
+.testimonial-content p,
+.testimonial-content blockquote,
+.testimonial-content cite,
+#testimonials blockquote,
+#testimonials blockquote p,
+#testimonials .wp-block-quote,
+#testimonials .wp-block-quote p,
+#testimonials figure blockquote,
+#testimonials figure blockquote p {
+  font-style: normal !important;
+  border-left: none !important;
+  padding-left: 0 !important;
+  margin: 0 !important;
+  font-size: 14.5px !important;
+  color: #d6d6da !important;
+  line-height: 1.6 !important;
+}
+
+/* WordPress Block Editor Styles inside Case Study Article */
+article h2 {
+  font-size: clamp(21px, 4.6vw, 26px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #f4f4f4;
+  line-height: 1.25;
+  margin: 44px 0 0;
+}
+
+article h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #e8e8ea;
+  letter-spacing: -0.01em;
+  margin: 30px 0 0;
+}
+
+article h4, article h5, article h6 {
+  font-weight: 600;
+  color: #e8e8ea;
+  margin: 24px 0 0;
+}
+
+article p {
+  color: #b6b6bd;
+  font-size: 15.5px;
+  line-height: 1.75;
+  margin: 16px 0 0;
+}
+
+article a {
+  color: var(--accent, #FF7A45);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+
+article a:hover {
+  color: #fff;
+}
+
+article ul, article ol {
+  margin: 16px 0 0;
+  padding-left: 20px;
+  color: #b6b6bd;
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+article li {
+  margin-bottom: 9px;
+}
+
+article li span {
+  color: #d6d6da;
+}
+
+article blockquote {
+  margin: 34px 0 0;
+  padding: 4px 0 4px 20px;
+  border-left: 2px solid var(--accent, #FF7A45);
+  font-size: clamp(18px, 3vw, 21px);
+  line-height: 1.5;
+  color: #e6e6e8;
+  letter-spacing: -0.01em;
+  font-style: italic;
+}
+
+article figure {
+  margin: 34px 0 0;
+}
+
+article figure img,
+article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+}
+
+article figcaption {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: #7c7c84;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+article hr,
+.wp-block-separator {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 40px 0;
+}
+
+article pre,
+article code {
+  font-family: 'JetBrains Mono', monospace;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 12px;
+  color: #ededf0;
+  font-size: 13.5px;
+  overflow-x: auto;
+}
+
+article table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+  font-size: 14.5px;
+}
+
+article th, article td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px;
+  text-align: left;
+  color: #b6b6bd;
+}
+
+article th {
+  color: #ededf0;
+  font-weight: 600;
+}
+
+/* WP Grid / Columns block compatibility */
+.wp-block-columns {
+  display: flex;
+  gap: 28px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 600px) {
+  .wp-block-columns {
+    flex-wrap: nowrap;
+  }
+}
+
+.wp-block-column {
+  flex: 1;
+  min-width: 180px;
+}
+
+/* Prevent nested blockquote lines */
+blockquote blockquote,
+article blockquote blockquote {
+  border-left: none !important;
+  padding-left: 0 !important;
+  margin-top: 10px !important;
+  font-style: normal !important;
+}
+
+/* Block Editor (Gutenberg) background & text adjustment */
+.editor-styles-wrapper {
+  background-color: #0a0a0b !important;
+  color: #ECECEC !important;
+  font-family: 'Hanken Grotesk', sans-serif !important;
+}
+
+/* Classic Editor (TinyMCE) editor background & text adjustment */
+body.mce-content-body {
+  background-color: #0a0a0b !important;
+  color: #ECECEC !important;
+  font-family: 'Hanken Grotesk', sans-serif !important;
+}
+
+/* Mobile Navigation Toggle Button Styling */
+.mobile-nav-toggle {
+  display: none; /* Hidden on desktop */
+  background: none;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  color: #6a6a72;
+  transition: color 0.2s;
+  outline: none;
+}
+
+.mobile-nav-toggle:hover {
+  color: #ECECEC;
+}
+
+/* Mobile Nav Drawer Container */
+.mobile-nav-drawer {
+  display: none; /* Hidden by default */
+  background: rgba(10, 10, 11, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  width: 100%;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 99;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.mobile-nav-drawer.is-open {
+  display: block;
+  max-height: 300px; /* Adjust according to menu items height */
+  padding: 20px 24px;
+}
+
+/* Mobile Menu Lists */
+.mobile-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.mobile-menu-list li {
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-menu-list li a,
+.mobile-nav a {
+  color: #8c8c94;
+  text-decoration: none;
+  display: block;
+  padding: 8px 0;
+  transition: color 0.2s, padding-left 0.2s;
+}
+
+.mobile-menu-list li a:hover,
+.mobile-nav a:hover {
+  color: #ECECEC;
+  padding-left: 4px;
+}
+
+/* Fallback list styling for mobile nav */
+.mobile-nav:not(:has(ul)) {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Media Queries for Mobile Hamburger Menu Toggle */
+@media (max-width: 600px) {
+  .desktop-nav {
+    display: none !important;
+  }
+  
+  .mobile-nav-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Lightbox Modal styling */
+.maya-lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 11, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.maya-lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.maya-lightbox-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.maya-lightbox-img {
+  max-width: 90%;
+  max-height: 85%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.9);
+  transition: transform 0.1s ease-out;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.maya-lightbox-img:active {
+  cursor: grabbing;
+}
+
+/* Lightbox Controls */
+.maya-lightbox-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ededf0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+  outline: none;
+  z-index: 1000001;
+}
+
+.maya-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent, #FF7A45);
+  transform: scale(1.05);
+}
+
+.maya-lightbox-toolbar {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(20, 20, 22, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 8px 16px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  z-index: 1000000;
+}
+
+.maya-lightbox-btn {
+  background: none;
+  border: none;
+  color: #a8a8b0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+  outline: none;
+}
+
+.maya-lightbox-btn:hover {
+  color: #ededf0;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.maya-lightbox-btn:active {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.maya-lightbox-indicator {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: #7c7c84;
+  padding: 0 6px;
+  min-width: 60px;
+  text-align: center;
+}
+
+/* Make images in work details clickable */
+article img,
+article figure img,
+.hero-image-zoomable {
+  cursor: zoom-in;
+  transition: opacity 0.25s, transform 0.25s;
+}
+
+article img:hover,
+article figure img:hover,
+.hero-image-zoomable:hover {
+  opacity: 0.95;
+  transform: scale(1.005);
+}
+
+
+
+

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Wallet 2.0 — UI & UX Portfolio</title>
+	
+	<!-- Google Fonts -->
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@600&display=swap">
+	
+	<!-- CSS Stylesheet -->
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div id="theme-root" style="min-height:100vh;background-color:#0a0a0b;background-image:radial-gradient(rgba(255,255,255,0.035) 1px,transparent 1px);background-size:26px 26px;color:#ECECEC;font-family:'Hanken Grotesk',sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;">
+
+	<span id="top"></span>
+	<!-- ===== HEADER ===== -->
+	<header style="position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(10,10,11,0.72);border-bottom:1px solid rgba(255,255,255,0.06);">
+		<div style="max-width:600px;margin:0 auto;padding:13px clamp(20px,5vw,40px);display:flex;align-items:center;justify-content:space-between;gap:14px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a72;">
+			
+			<div class="header-nav-wrapper">
+				<nav class="desktop-nav" style="display:flex;gap:18px;">
+					<a href="index.html#works" style="color:#6a6a72;text-decoration:none;transition:color .2s;" style-hover="color:#ECECEC;">Work</a>
+					<a href="index.html#experience" style="color:#6a6a72;text-decoration:none;transition:color .2s;" style-hover="color:#ECECEC;">Exp</a>
+					<a href="index.html#contact" style="color:#6a6a72;text-decoration:none;transition:color .2s;" style-hover="color:#ECECEC;">Contact</a>
+				</nav>
+
+				<button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+					<svg class="hamburger-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<line x1="3" y1="12" x2="21" y2="12"></line>
+						<line x1="3" y1="6" x2="21" y2="6"></line>
+						<line x1="3" y1="18" x2="21" y2="18"></line>
+					</svg>
+					<svg class="close-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+						<line x1="18" y1="6" x2="6" y2="18"></line>
+						<line x1="6" y1="6" x2="18" y2="18"></line>
+					</svg>
+				</button>
+			</div>
+
+			<span style="display:inline-flex;align-items:center;gap:8px;white-space:nowrap;color:#7a7a82;">
+				<span data-hide-sm>Jakarta</span>
+				<span data-hide-sm style="color:#3a3a40;">·</span>
+				<span data-clock>--:--:-- GMT+7</span>
+			</span>
+		</div>
+
+		<!-- Mobile Menu Drawer (hidden on desktop, slides down on mobile) -->
+		<div class="mobile-nav-drawer">
+			<nav class="mobile-nav">
+				<a href="index.html#works" style="color:#6a6a72;text-decoration:none;transition:color .2s;" style-hover="color:#ECECEC;">Work</a>
+				<a href="index.html#experience" style="color:#6a6a72;text-decoration:none;transition:color .2s;" style-hover="color:#ECECEC;">Exp</a>
+				<a href="index.html#contact" style="color:#6a6a72;text-decoration:none;transition:color .2s;" style-hover="color:#ECECEC;">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main id="content">
+
+		<!-- ===== TITLE BLOCK ===== -->
+		<section style="max-width:600px;margin:0 auto;padding:clamp(36px,7vw,60px) clamp(20px,5vw,40px) 0;">
+			<a href="index.html#works" style="display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:#7a7a82;text-decoration:none;transition:color .2s;" style-hover="color:var(--accent,#FF7A45);">
+				<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M19 12H5M11 18l-6-6 6-6"></path>
+				</svg>
+				Back
+			</a>
+
+			<div style="margin-top:26px;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;color:#5e5e66;display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+				<span>2024</span>
+				<span style="color:#3a3a40;">|</span>
+				<span>Fintech</span>
+			</div>
+
+			<h1 style="font-size:clamp(30px,7vw,46px);font-weight:600;letter-spacing:-0.03em;line-height:1.05;color:#f4f4f4;margin:16px 0 0;text-wrap:balance;">
+				Wallet 2.0 — payments, reimagined
+			</h1>
+		</section>
+
+		<!-- ===== WORK PROPERTIES ===== -->
+		<section style="max-width:600px;margin:0 auto;padding:clamp(30px,5vw,42px) clamp(20px,5vw,40px) 0;">
+			<div style="border:1px solid rgba(255,255,255,0.08);border-radius:14px;overflow:hidden;background:#0c0c0e;">
+				<div style="display:flex;align-items:flex-start;gap:18px;padding:15px 18px;">
+					<div style="flex:none;width:104px;padding-top:2px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#5e5e66;">Role</div>
+					<div style="flex:1;min-width:0;font-size:14.5px;font-weight:500;color:#ededf0;line-height:1.5;">Lead Product Designer</div>
+				</div>
+				<div style="display:flex;align-items:flex-start;gap:18px;padding:15px 18px;border-top:1px solid rgba(255,255,255,0.06);">
+					<div style="flex:none;width:104px;padding-top:2px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#5e5e66;">Duration</div>
+					<div style="flex:1;min-width:0;font-size:14.5px;font-weight:500;color:#ededf0;line-height:1.5;">6 months · 2024</div>
+				</div>
+				<div style="display:flex;align-items:flex-start;gap:18px;padding:15px 18px;border-top:1px solid rgba(255,255,255,0.06);">
+					<div style="flex:none;width:104px;padding-top:2px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#5e5e66;">Client</div>
+					<div style="flex:1;min-width:0;font-size:14.5px;font-weight:500;color:#ededf0;line-height:1.5;">Lyra — fintech super-app</div>
+				</div>
+				<div style="display:flex;align-items:flex-start;gap:18px;padding:15px 18px;border-top:1px solid rgba(255,255,255,0.06);">
+					<div style="flex:none;width:104px;padding-top:2px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#5e5e66;">Outcome</div>
+					<div style="flex:1;min-width:0;font-size:14.5px;font-weight:500;color:#dcdce0;line-height:1.6;">Lifted checkout conversion by 38% and cut payment-related support tickets in half within three months of launch — now the most-used tab in the app.</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== HERO IMAGE ===== -->
+		<section style="max-width:860px;margin:0 auto;padding:clamp(34px,6vw,54px) clamp(20px,5vw,40px) 0;">
+			<img src="images/wallet-hero.png" class="hero-image-zoomable wp-post-image" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);box-shadow:0 30px 70px -40px rgba(0,0,0,0.8);border-radius:18px;cursor:zoom-in;" alt="Wallet 2.0 Hero Mockup" />
+		</section>
+
+		<!-- ===== ARTICLE BODY ===== -->
+		<article style="max-width:600px;margin:0 auto;padding:clamp(44px,8vw,72px) clamp(20px,5vw,40px) 0;">
+			<p style="color:#c4c4ca;font-size:clamp(16px,2.3vw,17.5px);line-height:1.75;margin:0;">Lyra's wallet had grown by accretion — every team shipped its feature into the same tab until paying a friend took seven taps and three guesses. We were asked to make it feel effortless again, without losing a single capability.</p>
+
+			<h2 style="font-size:clamp(21px,4.6vw,26px);font-weight:600;letter-spacing:-0.02em;color:#f4f4f4;line-height:1.25;margin:44px 0 0;">The challenge</h2>
+			<p style="color:#b6b6bd;font-size:15.5px;line-height:1.75;margin:16px 0 0;">Usage data showed people abandoning payments at the confirmation step. Interviews pointed at the same culprits: unclear balances, hidden fees, and a layout that changed depending on how you arrived. The job wasn't to add — it was to <a href="#" style="color:var(--accent,#FF7A45);text-decoration:underline;text-underline-offset:2px;">remove and reorder</a>.</p>
+
+			<figure style="margin:34px 0 0;">
+				<img src="images/wallet-before.png" class="wp-post-image" style="display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;cursor:zoom-in;" alt="Research / Before State" />
+				<figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.04em;color:#7c7c84;margin-top:12px;line-height:1.5;">Before: the legacy payments tab, with six competing entry points.</figcaption>
+			</figure>
+
+			<h2 style="font-size:clamp(21px,4.6vw,26px);font-weight:600;letter-spacing:-0.02em;color:#f4f4f4;line-height:1.25;margin:44px 0 0;">Approach</h2>
+			<p style="color:#b6b6bd;font-size:15.5px;line-height:1.75;margin:16px 0 0;">We rebuilt the flow around a single question — <em style="color:#d6d6da;font-style:italic;">"how much, to whom, from where"</em> — and let everything else fall away into progressive disclosure.</p>
+
+			<h3 style="font-size:17px;font-weight:600;color:#e8e8ea;letter-spacing:-0.01em;margin:30px 0 0;">Principles we held to</h3>
+			<ul style="margin:16px 0 0;padding-left:20px;color:#b6b6bd;font-size:15.5px;line-height:1.65;display:flex;flex-direction:column;gap:9px;">
+				<li><span style="color:#d6d6da;">One primary action per screen.</span> Everything secondary moves to a sheet.</li>
+				<li><span style="color:#d6d6da;">Show the money first.</span> Balance and fees are visible before you commit.</li>
+				<li><span style="color:#d6d6da;">No dead ends.</span> Every error state offers the next step inline.</li>
+			</ul>
+
+			<blockquote style="margin:34px 0 0;padding:4px 0 4px 20px;border-left:2px solid var(--accent,#FF7A45);font-size:clamp(18px,3vw,21px);line-height:1.5;color:#e6e6e8;letter-spacing:-0.01em;">"The new flow felt less like a banking app and more like handing cash to a friend. That was exactly the bar."</blockquote>
+			<p style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#7c7c84;margin:14px 0 0;">— Priya Raman, VP Product</p>
+
+			<h3 style="font-size:17px;font-weight:600;color:#e8e8ea;letter-spacing:-0.01em;margin:34px 0 0;">From sketch to system</h3>
+			<p style="color:#b6b6bd;font-size:15.5px;line-height:1.75;margin:16px 0 0;">Each pattern was prototyped, tested with eight users, and then promoted into the design system so other squads inherited the same calm by default.</p>
+
+			<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:30px 0 0;">
+				<img src="images/wallet-screen-a.png" class="wp-post-image" style="display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;cursor:zoom-in;" alt="Simplified Send Money Flow" />
+				<img src="images/wallet-screen-b.png" class="wp-post-image" style="display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;cursor:zoom-in;" alt="Transaction Success Confirmation" />
+			</div>
+
+			<h2 style="font-size:clamp(21px,4.6vw,26px);font-weight:600;letter-spacing:-0.02em;color:#f4f4f4;line-height:1.25;margin:44px 0 0;">Outcome</h2>
+			<p style="color:#b6b6bd;font-size:15.5px;line-height:1.75;margin:16px 0 0;">Three months after rollout, checkout conversion was up 38%, support tickets about "failed payments" dropped by half, and the wallet became the most-used tab in the app.</p>
+			<ul style="margin:16px 0 0;padding-left:20px;color:#b6b6bd;font-size:15.5px;line-height:1.65;display:flex;flex-direction:column;gap:9px;">
+				<li><span style="color:#d6d6da;">+38%</span> checkout conversion</li>
+				<li><span style="color:#d6d6da;">2M+</span> monthly active wallet users</li>
+				<li><span style="color:#d6d6da;">−51%</span> payment-related support tickets</li>
+			</ul>
+		</article>
+
+		<!-- ===== OTHER WORKS ===== -->
+		<section style="max-width:600px;margin:0 auto;padding:clamp(64px,10vw,96px) clamp(20px,5vw,40px) 0;">
+			<div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#5e5e66;">More work</div>
+
+			<div style="margin-top:26px;display:flex;flex-direction:column;">
+				<!-- Fallback 1 (Pulse) -->
+				<a href="work-detail.html" style="display:flex;gap:16px;align-items:flex-start;justify-content:space-between;padding:20px 4px;border-top:1px solid rgba(255,255,255,0.08);text-decoration:none;color:inherit;border-radius:8px;transition:background .2s,padding .2s;" style-hover="background:rgba(255,255,255,0.025);padding-left:12px;padding-right:12px;">
+					<div style="flex:1;min-width:0;">
+						<div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;color:#5e5e66;">2023 · HEALTH</div>
+						<div style="font-size:16.5px;font-weight:600;color:#ededf0;margin-top:7px;">Pulse — daily habit &amp; wellness tracker</div>
+						<div style="color:#8c8c94;font-size:13.5px;line-height:1.5;margin-top:4px;">
+							Product Designer · Wellness Corp
+						</div>
+					</div>
+					<span style="flex:none;color:#5e5e66;margin-top:4px;transition:color .2s;" style-hover="color:var(--accent,#FF7A45);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M9 7h8v8"></path></svg></span>
+				</a>
+				<!-- Fallback 2 (Northbeam) -->
+				<a href="work-detail.html" style="display:flex;gap:16px;align-items:flex-start;justify-content:space-between;padding:20px 4px;border-top:1px solid rgba(255,255,255,0.08);text-decoration:none;color:inherit;border-radius:8px;transition:background .2s,padding .2s;" style-hover="background:rgba(255,255,255,0.025);padding-left:12px;padding-right:12px;">
+					<div style="flex:1;min-width:0;">
+						<div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;color:#5e5e66;">2023 · SAAS</div>
+						<div style="font-size:16.5px;font-weight:600;color:#ededf0;margin-top:7px;">Northbeam — analytics console</div>
+						<div style="color:#8c8c94;font-size:13.5px;line-height:1.5;margin-top:4px;">
+							Product Designer · Northbeam
+						</div>
+					</div>
+					<span style="flex:none;color:#5e5e66;margin-top:4px;transition:color .2s;" style-hover="color:var(--accent,#FF7A45);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M9 7h8v8"></path></svg></span>
+				</a>
+				<!-- Fallback 3 (Studio Kallon) -->
+				<a href="work-detail.html" style="display:flex;gap:16px;align-items:flex-start;justify-content:space-between;padding:20px 4px;border-top:1px solid rgba(255,255,255,0.08);border-bottom:1px solid rgba(255,255,255,0.08);text-decoration:none;color:inherit;border-radius:8px;transition:background .2s,padding .2s;" style-hover="background:rgba(255,255,255,0.025);padding-left:12px;padding-right:12px;">
+					<div style="flex:1;min-width:0;">
+						<div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;color:#5e5e66;">2022 · BRANDING</div>
+						<div style="font-size:16.5px;font-weight:600;color:#ededf0;margin-top:7px;">Studio Kallon — identity &amp; site</div>
+						<div style="color:#8c8c94;font-size:13.5px;line-height:1.5;margin-top:4px;">
+							UI/UX Designer · Studio Kallon
+						</div>
+					</div>
+					<span style="flex:none;color:#5e5e66;margin-top:4px;transition:color .2s;" style-hover="color:var(--accent,#FF7A45);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M9 7h8v8"></path></svg></span>
+				</a>
+			</div>
+		</section>
+
+	</main><!-- #content -->
+
+	<!-- ===== FOOTER ===== -->
+	<footer style="max-width:600px;margin:0 auto;padding:clamp(64px,10vw,96px) clamp(20px,5vw,40px) 36px;">
+		<div style="font-size:clamp(34px,9vw,58px);font-weight:600;letter-spacing:-0.03em;line-height:0.98;color:#ededf0;">
+			Maya Sutanto<span style="color:var(--accent,#FF7A45);">.</span>
+		</div>
+		<p style="margin:16px 0 0;max-width:34ch;color:#8c8c94;font-size:14.5px;line-height:1.6;">
+			Digital product designer crafting calm, end-to-end products. Always up for a good problem.
+		</p>
+
+		<div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.08);">
+			<div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#5e5e66;line-height:1.8;">
+				<div>© 2026 Maya Sutanto</div>
+			</div>
+			<a href="#top" style="display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#a8a8b0;text-decoration:none;transition:color .2s;" style-hover="color:var(--accent,#FF7A45);">
+				Back to top
+				<span style="display:inline-flex;width:26px;height:26px;border:1px solid rgba(255,255,255,0.14);border-radius:50%;align-items:center;justify-content:center;">
+					<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M12 19V5M6 11l6-6 6 6"></path>
+					</svg>
+				</span>
+			</a>
+		</div>
+	</footer>
+
+</div><!-- #theme-root -->
+
+<!-- Theme Scripts -->
+<script src="js/theme-script.js"></script>
+
+</body>
+</html>
